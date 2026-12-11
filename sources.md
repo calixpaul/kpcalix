@@ -186,3 +186,10 @@ WD-XRF. 공개 범위 3 mg/kg~4.6 질량%. 범위 아래에 해당 표준의 정
 
 ## 공식 근거가 아직 필요한 부분
 각 시험 카드에 번호만 적은 KS·EN·ASTM은 방법 후보 식별용이다. D86 자동법 정밀도 계수, 인화점의 시료별 절차, 계절·지역·생산/유통 단계별 품질기준, 현재 의무혼합 정책은 적용일 기준 원문을 대조한다. 공개되지 않은 실험실 SOP, 처리시간·절감률·연구비, 서비스 도입일은 근거로 쓰지 않는다.
+
+## 연습 PDF 정량 근거 대조
+- IEA, World Energy Outlook 2026, Current Policies Scenario. 세계 2025~2035년 대형 화물차·항공·석유화학 합계 석유수요 증가분 약 500만 배럴/일. 국내 전망·부문별 증가량·정책 목표로 전용하지 않는다. https://www.iea.org/reports/world-energy-outlook-2026/the-current-policies-scenario
+- 미국 DOE AFDC 공개 ASTM 규격표. D6751 B100 혼합기재의 40 °C 동점도 1.9~6.0 mm²/s. 국내 경유 및 임의 혼합유 판정에는 별도 적용규격이 필요하다. 공개 요약표의 개정판 표시와 계약상 적용 판본은 별도 대조한다. https://afdc.energy.gov/fuels/biodiesel-specifications
+- ICAO, CORSIA Sustainability Criteria, 기준 1.1. 해당 CORSIA SAF의 전과정 온실가스 배출량을 항공연료 기준선 대비 최소 10% 감축하는 지속가능성 요건이다. 모든 SAF의 물성 또는 혼합률 요건으로 해석하지 않는다. 생산시점에 해당하는 문서를 선택한다. https://www.icao.int/CORSIA/implementation-elements
+
+추가한 세 근거의 웹 대조일은 2026-12-11이다. IEA 수치는 시나리오 전망, DOE 표는 공개된 규격 요약, ICAO 항목은 적용 대상 연료의 지속가능성 기준이다. 개별 연료의 인증·적부 판정은 해당 판본과 전체 적용요건을 대조한다.
