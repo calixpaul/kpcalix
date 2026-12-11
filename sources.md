@@ -193,3 +193,8 @@ WD-XRF. 공개 범위 3 mg/kg~4.6 질량%. 범위 아래에 해당 표준의 정
 - ICAO, CORSIA Sustainability Criteria, 기준 1.1. 해당 CORSIA SAF의 전과정 온실가스 배출량을 항공연료 기준선 대비 최소 10% 감축하는 지속가능성 요건이다. 모든 SAF의 물성 또는 혼합률 요건으로 해석하지 않는다. 생산시점에 해당하는 문서를 선택한다. https://www.icao.int/CORSIA/implementation-elements
 
 추가한 세 근거의 웹 대조일은 2026-12-11이다. IEA 수치는 시나리오 전망, DOE 표는 공개된 규격 요약, ICAO 항목은 적용 대상 연료의 지속가능성 기준이다. 개별 연료의 인증·적부 판정은 해당 판본과 전체 적용요건을 대조한다.
+
+## 압축본의 공식 근거 바로찾기
+기관 법정업무: https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030151989
+SAF 경로: https://www.icao.int/SAF/saf-conversion-processes
+분석법 검증: https://www.eurachem.org/index.php/publications/guides/mv
