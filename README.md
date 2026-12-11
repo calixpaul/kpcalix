@@ -1,5 +1,5 @@
 # 한국석유관리원 최종 PT면접 · [PT.txt](PT.txt)
-**최신 실전 기준은 PT.txt 한 파일이다. 버전 1.0.0 · 최종 수정일 2026-12-11.**
+**최신 실전 기준은 PT.txt 한 파일이다. 버전 1.0.1 · 최종 수정일 2026-12-11.**
 
 [GitHub 파일 열기](https://github.com/calixpaul/kpcalix/blob/main/PT.txt) · [Raw 원문 열기](https://raw.githubusercontent.com/calixpaul/kpcalix/main/PT.txt)
 
